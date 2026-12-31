@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bonuschestextras",
+  "version": "1.0.0",
+  "name": "Bonus Chest Extras",
+  "description": "Adds 1 Moss Block and 1 Lava Bucket to the vanilla bonus chest, keeping all standard loot.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.bonuschestextras.BonusChestExtras"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "fabric-api": "*"
+  }
+}
